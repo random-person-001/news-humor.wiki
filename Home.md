@@ -1,5 +1,15 @@
 Welcome to the news-humor wiki!
 
+#Installation
+
+* Download and unzip the attached file to wherever you want
+* Go to chrome://extensions/
+* Check Developer Mode at the top
+* Click Load Unpacked Extension
+* Navigate to where you unzipped the file and say OK or whatever
+
+Whala!  It should run whenever you're on a newsish site.
+#Screenshots
 
 ![](http://s8.postimg.org/xlyvce6lx/replace.png)
 
