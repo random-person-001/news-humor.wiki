@@ -2,7 +2,7 @@ Welcome to the news-humor wiki!
 
 #Installation
 
-* Download and unzip the attached file to wherever you want
+* Download and unzip the zip file to wherever you want
 * Go to chrome://extensions/
 * Check Developer Mode at the top
 * Click Load Unpacked Extension
