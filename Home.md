@@ -11,6 +11,8 @@ Welcome to the news-humor wiki!
 Whala!  It should run whenever you're on a newsish site.
 #Screenshots
 
+![Now with a UI!!!!!](http://s9.postimg.org/n79yryx67/replace_screen.png)
+
 ![](http://s8.postimg.org/xlyvce6lx/replace.png)
 
 ![](http://s8.postimg.org/y2oockjqt/replace2.png)
