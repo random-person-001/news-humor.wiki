@@ -3,8 +3,7 @@ Welcome to the news-humor wiki!
 #Installation
 
 ###From the Chrome Web Store
-You can probably find News Humor by searching the Chrome Web Store
-* If you need the link, it's https://chrome.google.com/webstore/detail/news-humor/nbmoehlldhjdaciopjnpkelljccchalc/
+You can probably find News Humor by searching the Chrome Web Store.  Otherwise, if you need the link, it's https://chrome.google.com/webstore/detail/news-humor/nbmoehlldhjdaciopjnpkelljccchalc/
 
 ###Manual
 * Download and unzip the zip file to wherever you want
